@@ -1,41 +1,41 @@
 # 🛰️ 娜娜技术雷达 · 2026-12-16
 
-> 采集 1028 条 · 7 个信源 · 纯数据版
+> 采集 1048 条 · 7 个信源 · 纯数据版
 
 ---
 
-## 📺 B站（693 条，展示 Top 15）
+## 📺 B站（707 条，展示 Top 15）
 
-- `13078285` **疯狂AI阁** · [《无礼治无理》1-4合集【AI月月抢位赛】](https://www.bilibili.com/video/BV1EVC7zzEFw)
-- `12844200` **岩罗Crv** · [沈腾·斯内普在霍格沃茨的第一堂课](https://www.bilibili.com/video/BV1uPCvzzEGC)
-- `6976202` **快乐阿托** · [非凡之恶：这两人玩GTA6认识的](https://www.bilibili.com/video/BV11Qs46UEQg)
-- `4917565` **动漫夯大力** · [悟空：我留下的证据【AI全民制作人】](https://www.bilibili.com/video/BV1aMyPzbEh8)
-- `3448090` **猫猫运行中** · [我剪了个指甲，我家猫以为我的爪子被咬掉了](https://www.bilibili.com/video/BV1saCezhEDj)
-- `3351407` **迷茫的小王吖** · [当我可以看到一切事物发生的概率【AI全民制作人】](https://www.bilibili.com/video/BV1vKyKzBEp8)
-- `2999350` **至冬zhidong** · [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](https://www.bilibili.com/video/BV1YvkSzDENs)
-- `2705074` **小熊贝波的音乐机** · [循环歌曲｜&#x27;鸡肉卷的诞生：一只炸鸡腿引发的闹剧！ ’｜《海阔天空尾奏AIの小曲》](https://www.bilibili.com/video/BV1LekQzFEeK)
-- `2696879` **生灵记-** · [墙里砸出来6000万，这个钱到底敢花吗？本视频由奇想AI生成](https://www.bilibili.com/video/BV1VcCtzbE28)
-- `2645151` **历史切片o** · [1917 年的美国周二禁肉，那卖鸡肠算不算？【AI全民制作人】](https://www.bilibili.com/video/BV1acyFzmE3v)
-- `2544098` **Cheems大泥鳅** · [搞笑小品之当人工智能有意识](https://www.bilibili.com/video/BV1wikUzwET7)
-- `2357371` **高坂大芥末** · [b 站 热 度 年 度 总 结 ★【年度套娃2026】](https://www.bilibili.com/video/BV1qPCFzQEBR)
-- `2232803` **阿猫阿狗AIGC** · [《癫佬外传2》一口气纯享版【AI全民制作人】](https://www.bilibili.com/video/BV1R6Czz8EZZ)
-- `2190399` **阿鱼AIGC-** · [00后童年没手机，是不是很无聊？](https://www.bilibili.com/video/BV18DCjzsEwF)
-- `2063399` **织-梦-机** · [大肥鱼喝大了](https://www.bilibili.com/video/BV1NvCLz2EnJ)
+- `16093582` **Nero_闪灵** · [当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】](https://www.bilibili.com/video/BV1atse6EEfx)
+- `13394709` **疯狂AI阁** · [《无礼治无理》1-4合集【AI月月抢位赛】](https://www.bilibili.com/video/BV1EVC7zzEFw)
+- `13182602` **岩罗Crv** · [沈腾·斯内普在霍格沃茨的第一堂课](https://www.bilibili.com/video/BV1uPCvzzEGC)
+- `7008351` **快乐阿托** · [非凡之恶：这两人玩GTA6认识的](https://www.bilibili.com/video/BV11Qs46UEQg)
+- `6197750` **69岁牢二次元** · [《520AM》司凤版⚡思罢吗乐队激情演奏！小时候这集听哭了😭【AI MV大赛】](https://www.bilibili.com/video/BV1vQybzKEhr)
+- `5327003` **动漫夯大力** · [悟空：我留下的证据【AI全民制作人】](https://www.bilibili.com/video/BV1aMyPzbEh8)
+- `3529276` **迷茫的小王吖** · [当我可以看到一切事物发生的概率【AI全民制作人】](https://www.bilibili.com/video/BV1vKyKzBEp8)
+- `3492578` **猫猫运行中** · [我剪了个指甲，我家猫以为我的爪子被咬掉了](https://www.bilibili.com/video/BV1saCezhEDj)
+- `3031862` **至冬zhidong** · [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](https://www.bilibili.com/video/BV1YvkSzDENs)
+- `2713461` **小熊贝波的音乐机** · [循环歌曲｜&#x27;鸡肉卷的诞生：一只炸鸡腿引发的闹剧！ ’｜《海阔天空尾奏AIの小曲》](https://www.bilibili.com/video/BV1LekQzFEeK)
+- `2702947` **历史切片o** · [1917 年的美国周二禁肉，那卖鸡肠算不算？【AI全民制作人】](https://www.bilibili.com/video/BV1acyFzmE3v)
+- `2700349` **生灵记-** · [墙里砸出来6000万，这个钱到底敢花吗？本视频由奇想AI生成](https://www.bilibili.com/video/BV1VcCtzbE28)
+- `2648449` **高坂大芥末** · [b 站 热 度 年 度 总 结 ★【年度套娃2026】](https://www.bilibili.com/video/BV1qPCFzQEBR)
+- `2381264` **阿猫阿狗AIGC** · [《癫佬外传2》一口气纯享版【AI全民制作人】](https://www.bilibili.com/video/BV1R6Czz8EZZ)
+- `2343801` **是蒋先生哇** · [奶龙：给豆包买瓜子儿去！](https://www.bilibili.com/video/BV19RC1z5EYf)
 
-## 🐙 GitHub（196 条，展示 Top 10）
+## 🐙 GitHub（199 条，展示 Top 10）
 
-- `347957` **mattpocock** · [mattpocock/skills](https://github.com/mattpocock/skills) `[repo]`
-- `338284` **obra** · [obra/superpowers](https://github.com/obra/superpowers) `[repo]`
-- `272769` **NousResearch** · [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) `[repo]`
-- `106166` **heygen-com** · [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `[repo]`
-- `49356` **shiyu-coder** · [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) `[repo]`
-- `40951` **mksglu** · [mksglu/context-mode](https://github.com/mksglu/context-mode) `[repo]`
-- `27802` **wrong-nebula** · [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `[repo]`
-- `15234` **BitterSecurity** · [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) `[repo]`
-- `13751` **tiann** · [tiann/iDroid](https://github.com/tiann/iDroid) `[repo]`
-- `13670` **horizon-rust** · [horizon-rust/horizon](https://github.com/horizon-rust/horizon) `[repo]`
+- `348862` **mattpocock** · [mattpocock/skills](https://github.com/mattpocock/skills) `[repo]`
+- `338865` **obra** · [obra/superpowers](https://github.com/obra/superpowers) `[repo]`
+- `273306` **NousResearch** · [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) `[repo]`
+- `107655` **heygen-com** · [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `[repo]`
+- `49612` **shiyu-coder** · [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) `[repo]`
+- `41513` **mksglu** · [mksglu/context-mode](https://github.com/mksglu/context-mode) `[repo]`
+- `17018` **BitterSecurity** · [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) `[repo]`
+- `14389` **horizon-rust** · [horizon-rust/horizon](https://github.com/horizon-rust/horizon) `[repo]`
+- `14341` **tiann** · [tiann/iDroid](https://github.com/tiann/iDroid) `[repo]`
+- `12108` **walidboulanouar** · [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) `[repo]`
 
-## 🤗 HuggingFace（53 条，展示 Top 5）
+## 🤗 HuggingFace（51 条，展示 Top 5）
 
 - **deepseek-ai** · [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) `[model]`
 - **Qwen** · [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) `[model]`
@@ -45,43 +45,43 @@
 
 ## 🔥 B站热门（50 条，展示 Top 10）
 
-- [中美元首海湖庄园再相聚](https://search.bilibili.com/all?keyword=中美元首海湖庄园再相聚) `[hotword]`
-- [76人崩盘责任到底在谁](https://search.bilibili.com/all?keyword=76人崩盘责任到底在谁) `[hotword]`
-- [实测GPT6.3 Astra全球图寻能力](https://search.bilibili.com/all?keyword=实测GPT6.3 Astra全球图寻能力) `[hotword]`
-- [OpenAI宣称攻克了比尔猜想](https://search.bilibili.com/all?keyword=OpenAI宣称攻克了比尔猜想) `[hotword]`
-- [复联5对于漫威宇宙有多关键](https://search.bilibili.com/all?keyword=复联5对于漫威宇宙有多关键) `[hotword]`
-- [VCT今年外战之王是哪支战队](https://search.bilibili.com/all?keyword=VCT今年外战之王是哪支战队) `[hotword]`
-- [OpenAI攻克强力数猜想](https://search.bilibili.com/all?keyword=OpenAI攻克强力数猜想) `[hotword]`
-- [漫威宇宙七年全剧情回顾](https://search.bilibili.com/all?keyword=漫威宇宙七年全剧情回顾) `[hotword]`
-- [珠海航展世界巡演](https://search.bilibili.com/all?keyword=珠海航展世界巡演) `[hotword]`
-- [ABC猜想为什么会引起学术论战](https://search.bilibili.com/all?keyword=ABC猜想为什么会引起学术论战) `[hotword]`
+- [习近平同特朗普举行会晤](https://search.bilibili.com/all?keyword=习近平同特朗普举行会晤) `[hotword]`
+- [特朗普突然结束发言说我要走了](https://search.bilibili.com/all?keyword=特朗普突然结束发言说我要走了) `[hotword]`
+- [复联5无剧透点评](https://search.bilibili.com/all?keyword=复联5无剧透点评) `[hotword]`
+- [甲亢哥中国行最后一站](https://search.bilibili.com/all?keyword=甲亢哥中国行最后一站) `[hotword]`
+- [年度梗藏品你集齐了吗](https://search.bilibili.com/all?keyword=年度梗藏品你集齐了吗) `[hotword]`
+- [复联5首映第一波评价来了](https://search.bilibili.com/all?keyword=复联5首映第一波评价来了) `[hotword]`
+- [新海诚新作将公布](https://search.bilibili.com/all?keyword=新海诚新作将公布) `[hotword]`
+- [Claude锐评要被AI替代的职业](https://search.bilibili.com/all?keyword=Claude锐评要被AI替代的职业) `[hotword]`
+- [约基奇莫兰特冲突双双被驱逐](https://search.bilibili.com/all?keyword=约基奇莫兰特冲突双双被驱逐) `[hotword]`
+- [molodoy返乡被网红赠车](https://search.bilibili.com/all?keyword=molodoy返乡被网红赠车) `[hotword]`
+
+## 🚀 Product Hunt（17 条，展示 Top 5）
+
+- **Product Hunt** · [viewtower.ai](https://www.producthunt.com/products/viewtower-ai) `[news]`
+- **Product Hunt** · [Loosn](https://www.producthunt.com/products/loosn) `[news]`
+- **Product Hunt** · [Google Lyria 4](https://www.producthunt.com/products/google) `[news]`
+- **Product Hunt** · [Kea by Heard Labs](https://www.producthunt.com/products/kea-by-heard-labs) `[news]`
+- **Product Hunt** · [Tempo](https://www.producthunt.com/products/tempo-labs) `[news]`
 
 ## 💬 Hacker News（14 条，展示 Top 8）
 
-- `2283` **dares2573** · [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) `[story]`
-- `1587` **amima** · [Skydive](https://openai.com/index/meet-skydive/) `[story]`
-- `804` **bigwheels** · [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) `[story]`
-- `653` **JacquesLRB** · [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) `[story]`
-- `599` **asdfologist** · [Gemini Agent](https://gemini.google/overview/agent/) `[story]`
-- `427` **daRealDodo** · [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor) `[story]`
-- `281` **ilamont** · [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) `[story]`
-- `184` **adamisnotroman** · [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) `[story]`
-
-## 🚀 Product Hunt（12 条，展示 Top 5）
-
-- **Product Hunt** · [Claude Widgets](https://www.producthunt.com/products/claude) `[news]`
-- **Product Hunt** · [Skydive in ChatGPT](https://www.producthunt.com/products/openai) `[news]`
-- **Product Hunt** · [Nuv1](https://www.producthunt.com/products/nuv1) `[news]`
-- **Product Hunt** · [Stoic Browser](https://www.producthunt.com/products/stoic-browser) `[news]`
-- **Product Hunt** · [postmote](https://www.producthunt.com/products/postmote) `[news]`
+- `920` **bigwheels** · [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) `[story]`
+- `867` **aghuang** · [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) `[story]`
+- `437` **technics256** · [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) `[story]`
+- `423` **ravenical** · [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) `[story]`
+- `245` **syntheticheart** · [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) `[story]`
+- `217` **notfried** · [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) `[story]`
+- `217` **jo3_l** · [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) `[story]`
+- `168` **bananaflag** · [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) `[story]`
 
 ## 📰 量子位（10 条，展示 Top 5）
 
-- **量子位** · [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html) `[news]`
-- **量子位** · [00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力](https://www.qbitai.com/2026/12/517224.html) `[news]`
-- **量子位** · [蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027](https://www.qbitai.com/2026/12/517194.html) `[news]`
-- **量子位** · [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html) `[news]`
-- **量子位** · [全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统](https://www.qbitai.com/2026/12/517161.html) `[news]`
+- **量子位** · [国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！](https://www.qbitai.com/2026/12/517454.html) `[news]`
+- **量子位** · [物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车](https://www.qbitai.com/2026/12/517395.html) `[news]`
+- **量子位** · [国产超节点，“旗舰”来了！](https://www.qbitai.com/2026/12/517388.html) `[news]`
+- **量子位** · [阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应](https://www.qbitai.com/2026/12/517377.html) `[news]`
+- **量子位** · [倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了](https://www.qbitai.com/2026/12/517350.html) `[news]`
 
 ---
 *由娜娜技术雷达于 2026-12-16 自动生成 · 纯数据版，不含 AI 摘要*
